@@ -44,6 +44,7 @@ Three versions of the text are available, with different transcription conventio
 
 - wharton.xml: TEI XML source file containing transcribed text with markup tags.
 - wharton-schema.rnc: schema that defines which tags are allowed in the XML file.
+- wharton-schema.xml: ODD file that defines allowed tags similarly to the schema.
 - XSL files for transforming XML to HTML. These generate human-readable text with different transcription conventions from the same XML source file:
 	- wharton-clean-html.xsl: a clean transcript for ease of reading.
 	- wharton-diplomatic-html.xsl: a diplomatic transcript that preserves the original orthography as far as possible.
@@ -78,3 +79,5 @@ Although the version of the text provided here is more accurately transcribed an
 The original text is out of copyright in the UK because it was first published in 1853, and the author lived in the 17th-century, and so must have died a long time before publication. It is likely to be out of copyright in all territories that have standard terms for published works based on the author's life.
 
 Any rights held by Gavin Robinson in the source code or documentation are waived by CC0.
+
+Although all material here is freely reusable, I advise you not to use it to make yet another unsatisfactory edition. We are already close to having as many unsatisfactory published editions as there are original letters.
