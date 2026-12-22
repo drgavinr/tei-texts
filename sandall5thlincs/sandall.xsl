@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="2.0"  xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns="http://www.w3.org/1999/xhtml" exclude-result-prefixes="tei">
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="3.0"  xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns="http://www.w3.org/1999/xhtml" exclude-result-prefixes="tei">
     
     
     <!-- Set up output formats. -->
     <xsl:output method="text" name="text"/>
-    <xsl:output method="html" indent="yes" name="html"/>
+    <xsl:output method="html" version="5" indent="yes" name="html"/>
     
     <!-- Main template. Outputs HTML file for front matter and one HTML file for each chapter. -->
     <xsl:template match="/">
@@ -22,7 +22,10 @@
                         <title><xsl:value-of select="//tei:fileDesc/tei:titleStmt/tei:title"/></title>
                     </head>
                     <body>
+                        <header>
                         <xsl:call-template name="about"/>
+                        </header>
+                        <main>
                     <xsl:for-each select="tei:titlePage">
                         <xsl:apply-templates/>
                         <xsl:if test="@facs"><a class="pageimage"><xsl:attribute name="href" select="./@facs"/>[view page image]</a></xsl:if>
@@ -36,7 +39,7 @@
                         <xsl:for-each select="//tei:availability/tei:p">
                             <p><xsl:value-of select="."/></p>
                         </xsl:for-each>
-                        
+                        </main>
                      
                      
                 </body>
@@ -46,9 +49,8 @@
         
         <!-- Chapters -->
         <xsl:for-each select="//tei:div1[./@type!='contents']">
-            <xsl:variable name="filename" select="concat('html/',@n,'.html')" />
             
-            <xsl:result-document href="{$filename}" format="html">
+            <xsl:result-document href="{'html/' || @n || '.html'}" format="html">
                 <html>
                     <head>
                         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
@@ -60,11 +62,17 @@
                         <title><xsl:value-of select="tei:head"/> (Sandall, 5th Lincolnshire Regiment)</title>
                     </head>
                     <body>
+                        <header>
                         <h1>T.E. Sandall, History of the 5th Battalion Lincolnshire Regiment (1922)</h1>
                             <xsl:call-template name="about"/>
                         <xsl:call-template name="nav"/>
+                        </header>
+                        <main>
                     <xsl:apply-templates/>
+                        </main>
+                        <footer>
                         <xsl:call-template name="nav"/>
+                        </footer>
                     </body>
                 </html>
             </xsl:result-document>
@@ -93,6 +101,10 @@
   body {
     max-width: 25em;
   }
+}
+
+body {
+font-family:Georgia,serif;
 }
 
 h1 {
@@ -237,9 +249,7 @@ font-size:1.2rem;
     <!-- Templates previously in separate files -->
     <!-- Link to About page. Needs to be included separately from navigation links on Contents page. -->
     <xsl:template name="about">
-        <div class="search">
             <p><a href="https://github.com/drgavinr/tei-texts/tree/main/sandall5thlincs">About</a></p>
-        </div>
     </xsl:template>
     
     <!-- Navigation links for top and bottom of chapter pages. -->
@@ -285,9 +295,12 @@ font-size:1.2rem;
                     <title>Index of People (Sandall, 5th Lincolnshire Regiment)</title>
                 </head>
                 <body>
+                    <header>
                     <h1>T.E. Sandall, History of the 5th Battalion Lincolnshire Regiment (1922)</h1>
                     <xsl:call-template name="about"/>
                     <xsl:call-template name="nav"/>
+                    </header>
+                    <main>
                     <h2>Index of People</h2>
                     <p>The first level of list items are subject headings for each person. If they are hyperlinks, the links lead to external identifiers. The second level, below each heading, is a list of links to mentions of this person in the text.</p>
                     <ul>
@@ -299,7 +312,10 @@ font-size:1.2rem;
                             </li>
                         </xsl:for-each-group>
                     </ul>
+                    </main>
+                    <footer>
                     <xsl:call-template name="nav"/>
+                    </footer>
                 </body>
             </html>
         </xsl:result-document>
@@ -319,9 +335,12 @@ font-size:1.2rem;
                     <title>Index of Places (Sandall, 5th Lincolnshire Regiment)</title>
                 </head>
                 <body>
+                    <header>
                     <h1>T.E. Sandall, History of the 5th Battalion Lincolnshire Regiment (1922)</h1>
                     <xsl:call-template name="about"/>
                     <xsl:call-template name="nav"/>
+                    </header>
+                    <main>
                     <h2>Index of Places</h2>
                     <p>The first level of list items are subject headings for each place. If they are hyperlinks, the links lead to external identifiers. The second level, below each heading, is a list of links to mentions of this place in the text.</p>
                     <ul>
@@ -333,7 +352,10 @@ font-size:1.2rem;
                             </li>
                         </xsl:for-each-group>
                     </ul>
+                    </main>
+                        <footer>
                     <xsl:call-template name="nav"/>
+                    </footer>
                 </body>
             </html>
         </xsl:result-document>
