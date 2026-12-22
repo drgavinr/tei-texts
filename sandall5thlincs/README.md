@@ -33,7 +33,13 @@ The text of Sandall's book was OCRd using Abby Finereader and encoded as TEI P5 
 
 ## Copyright
 
-The original text is in the public domain in the UK as copyright has expired. It was first published in 1922. Thomas Edward Sandall died on 31 May 1930 and George Harris Teall died on 21 June 1939.
+The original text was first published in the UK in 1922.
+
+Thomas Edward Sandall died on 31 May 1930 (certificate: GRO, Deaths 1930 Q2, West Ham, vol. 4a, p. 324; death notice: The Times, 2 June 1930, issue 45528, p. 1).
+
+George Harris Teall died on 21 June 1939 (certificate: GRO, Deaths 1939 Q2, Chelsea, vol. 1a, p. 420; death notice: The Times, 23 June 1939, issue 48339, p.1; obituary: The Times, 26 June 1939, issue 48341, p. 9).
+
+The original text is out of copyright in the UK and in all other territories that have a standard term for published works of life plus 70 years or less, or where the shorter term applies to foreign works.
 
 The original text is in the public domain in the US as it was published before 1923.
 
@@ -43,7 +49,7 @@ The digital text does not have its own copyright as it is an unoriginal copy of 
 
 No intellectual property rights are believed to subsist in the XML markup. If any such rights do subsist, they are waived by CC0.
 
-All intellectual property rights in documentation, supporting material, and associated style sheets are waived by CC0.
+Any intellectual property rights in documentation, supporting material, and associated style sheets are waived by CC0.
 
 ## Acknowledgements
 
