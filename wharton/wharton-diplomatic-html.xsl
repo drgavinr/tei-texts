@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="2.0"  xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns="http://www.w3.org/1999/xhtml" exclude-result-prefixes="tei">
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="3.0"  xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns="http://www.w3.org/1999/xhtml" exclude-result-prefixes="tei">
     <!-- Set up output formats. -->
     <xsl:output method="text" name="text"/>
-    <xsl:output method="html" indent="yes" name="html"/>
+    <xsl:output method="html" version="5" indent="yes" name="html"/>
     
     <!-- Include shared templates -->
     <xsl:include href="wharton-include.xsl"/>
@@ -69,15 +69,17 @@ padding: 0;
                     </style>
                     <title>Wharton Letters: Diplomatic</title></head>
                 <body class="indexpage">
+                    <header>
                     <xsl:call-template name="aboutlink"/>
+                    </header>
+                    <main>
                     <h1>Nehemiah Wharton's Letters: Diplomatic Transcript</h1>
                     <p class="indexpage">Letters from Nehemiah Wharton, a parliamentarian soldier in the English Civil War, to George Willingham, his former master.</p>
                     <p class="indexpage">This is a diplomatic transcript which preserves most original features of the text with minimal editorial intervention. Transcription conventions are documented below.</p>
                     <h2>Contents</h2>
                     <ul>
                         <xsl:for-each select="//tei:group/tei:text">
-                            <xsl:variable name="pagelink" select="concat(@xml:id,'.html')" />
-                            <li><a href="{$pagelink}"><xsl:value-of select="@n"/></a>: <xsl:value-of select="format-date(.//tei:dateline/tei:date/@when-custom, '[D1o] [MNn] [Y]', 'en', (), () )" /></li>
+                            <li><a href="{@xml:id || '.html'}"><xsl:value-of select="@n"/></a>: <xsl:value-of select="format-date(.//tei:dateline/tei:date/@when-custom, '[D1o] [MNn] [Y]', 'en', (), () )" /></li>
                         </xsl:for-each>
                     </ul>
                     <h2>Transcription conventions</h2>
@@ -97,6 +99,7 @@ padding: 0;
                         <li>Text highlighted by underlining in the manuscript is underlined in the transcript: <u>word</u>. Manicules are not represented.</li>
                         
                     </ul>
+                    </main>
                 </body>
             </html>
             
@@ -105,8 +108,7 @@ padding: 0;
         
         <!-- Select each text and create separate output file for each. -->
         <xsl:for-each select="//tei:group/tei:text">
-            <xsl:variable name="filename" select="concat('html/diplomatic/',@xml:id,'.html')" />
-            <xsl:result-document href="{$filename}" format="html"><xsl:call-template name="pagewrapper"/>
+            <xsl:result-document href="{'html/diplomatic/' || @xml:id || '.html'}" format="html"><xsl:call-template name="pagewrapper"/>
             </xsl:result-document>
         </xsl:for-each>
     </xsl:template>

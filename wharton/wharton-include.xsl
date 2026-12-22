@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="2.0"  xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns="http://www.w3.org/1999/xhtml" exclude-result-prefixes="tei">
-    <!-- Set up output formats. -->
-    <xsl:output method="text" name="text"/>
-    <xsl:output method="html" indent="yes" name="html"/>
+    
     
     <!-- next and previous links template -->
     <xsl:template name="nav">
@@ -37,11 +35,17 @@
                 </style>
                 <title><xsl:value-of select="@n"/></title></head>
             <body>
+                <header>
                 <xsl:call-template name="aboutlink"/>
                 <xsl:call-template name="nav"/>
+                </header>
+                <main>
                 <h1>[<xsl:value-of select="@n"/>]</h1>
                 <xsl:apply-templates/>
+                </main>
+                <footer>
                 <xsl:call-template name="nav"/>
+                </footer>
             </body>
     </html>
     </xsl:template>
