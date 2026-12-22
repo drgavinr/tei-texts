@@ -19,6 +19,10 @@ body{
   }
 }
 
+body {
+font-family:Georgia,serif;
+}
+
 h1 {
 text-align : left;
 font-size:1.2rem;
