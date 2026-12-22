@@ -5,15 +5,15 @@
         <fileDesc>
             <titleStmt>
                 <title>Sandall's History of 1/5th Lincolnshire Regiment: A Digital Edition</title>
-                <principal><forename>Gavin</forename> <surname>Robinson</surname></principal>
-                <author><forename>Thomas</forename> <forename>Edward</forename> <surname>Sandall</surname></author>
-                <author><forename>George</forename> <forename>Harris</forename> <surname>Teall</surname></author>
+                <principal ref="https://orcid.org/0000-0003-3818-8996"><forename>Gavin</forename> <surname>Robinson</surname></principal>
+                <author ref="https://www.wikidata.org/wiki/Q115592757"><forename>Thomas</forename> <forename>Edward</forename> <surname>Sandall</surname></author>
+                <author ref="https://www.wikidata.org/wiki/Q115592850"><forename>George</forename> <forename>Harris</forename> <surname>Teall</surname></author>
             </titleStmt>
             <editionStmt>
                 <edition n="2.8">Version 2.8</edition>
             </editionStmt>
             <publicationStmt>
-                <authority><forename>Gavin</forename> <surname>Robinson</surname></authority>
+                <authority ref="https://orcid.org/0000-0003-3818-8996"><forename>Gavin</forename> <surname>Robinson</surname></authority>
                 <availability status="free">
                     <p>The original text was first published in the UK in 1922.</p>
                     <p>Thomas Edward Sandall died on 31 May 1930 (certificate: GRO, Deaths 1930 Q2, West Ham, vol. 4a, p. 324; death notice: The Times, 2 June 1930, issue 45528, p. 1).</p>
@@ -120,7 +120,7 @@
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change when="2026-12-22">Added more details of copyright status and evidence for deaths of authors. Changed version to 2.8 to reflect this change.</change>
+            <change when="2026-12-22">Added more details of copyright status and evidence for deaths of authors. Added @ref to authors and editor. Changed version to 2.8 to reflect this change.</change>
             <change when="2026-09-04">Added <gi>author</gi> element for George Harris Teall in <gi>titleStmt</gi> as he had been omitted in error. Changed version to 2.7 to reflect this change.</change>
             <change when="2026-05-12">Corrected Sousatre to Souastre on page 73 and updated tag usage for extra <gi>corr</gi> tag. Changed version to 2.6 to reflect this change.</change>
             <change when="2025-06-22">Changed version to 2.5. Added <gi>gi</gi> tags to header. Updated documentation in some <gi>tagUsage</gi> tags.</change>
