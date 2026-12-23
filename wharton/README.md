@@ -30,7 +30,7 @@ As far as I know, this is the only published transcript that:
 - flags uncertain words.
 - is marked up with TEI XML.
 
-It is not a complete scholarly edition as it does not include any editorial notes or an index of names. This is a serious omission because Wharton's own identifications of people and their houses can be very misleading.
+It is not a complete scholarly edition as it does not include any editorial notes or an index of names. This is a serious omission because Wharton's own identifications of people and their houses can be very misleading, and because previous editors have made mistakes in their notes.
 
 ## Human-readable text
 
