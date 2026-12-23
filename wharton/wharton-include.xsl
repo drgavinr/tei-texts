@@ -50,4 +50,16 @@
     </html>
     </xsl:template>
     
+    <!-- Standard intro text for index.html of all versions -->
+    <xsl:template name="intro">
+        <p class="indexpage">Letters from Nehemiah Wharton, a parliamentarian soldier in the English Civil War, to George Willingham, his former master.</p>
+        <p class="indexpage">This is an interim version edited by Dr Gavin Robinson. It is a more accurate and consistent transcript than any previous edition, but it is not a complete scholarly edition. See <a href="https://github.com/drgavinr/tei-texts/tree/main/wharton">Github repository</a> for documentation and source code.</p>
+        
+    </xsl:template>
+    
+    <!-- Rights statement for all index pages -->
+    <xsl:template name="rights">
+        <h2>Rights statement</h2>
+        <p class="indexpage">The original text is out of copyright because it was first published in 1853 and the author lived in the 17th century. This transcript has no copyright because it is an unoriginal copy of an existing work. Any rights held by Gavin Robinson are waived under CC0.</p>
+    </xsl:template>
 </xsl:stylesheet>

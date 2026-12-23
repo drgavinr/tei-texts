@@ -74,7 +74,7 @@ padding: 0;
                     </header>
                     <main>
                     <h1>Nehemiah Wharton's Letters: Intermediate Transcript</h1>
-                    <p class="indexpage">Letters from Nehemiah Wharton, a parliamentarian soldier in the English Civil War, to George Willingham, his former master.</p>
+                        <xsl:call-template name="intro"/>
                     <p class="indexpage">This is an intermediate transcript which includes some editorial interventions. Transcription conventions are documented below.</p>
                     <h2>Contents</h2>
                     <ul>
@@ -105,6 +105,7 @@ padding: 0;
                         <li>No highlighting is represented.</li>
                         
                     </ul>
+                        <xsl:call-template name="rights"/>
                     </main>
                 </body>
             </html>

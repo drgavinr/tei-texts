@@ -74,7 +74,7 @@ padding: 0;
                     </header>
                     <main>
                     <h1>Nehemiah Wharton's Letters: Diplomatic Transcript</h1>
-                    <p class="indexpage">Letters from Nehemiah Wharton, a parliamentarian soldier in the English Civil War, to George Willingham, his former master.</p>
+                    <xsl:call-template name="intro"/>
                     <p class="indexpage">This is a diplomatic transcript which preserves most original features of the text with minimal editorial intervention. Transcription conventions are documented below.</p>
                     <h2>Contents</h2>
                     <ul>
@@ -99,6 +99,7 @@ padding: 0;
                         <li>Text highlighted by underlining in the manuscript is underlined in the transcript: <u>word</u>. Manicules are not represented.</li>
                         
                     </ul>
+                        <xsl:call-template name="rights"/>
                     </main>
                 </body>
             </html>

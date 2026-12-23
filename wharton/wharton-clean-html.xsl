@@ -71,7 +71,7 @@ padding: 0;
                     </header>
                     <main>
                     <h1>Nehemiah Wharton's Letters: Clean Transcript</h1>
-                    <p>Letters from Nehemiah Wharton, a parliamentarian soldier in the English Civil War, to George Willingham, his former master.</p>
+                        <xsl:call-template name="intro"/>
                     <p>This is a clean transcript which includes silent expansions and corrections for ease of reading. Transcription conventions are documented below.</p>
                     <h2>Contents</h2>
                     <ul>
@@ -102,6 +102,7 @@ padding: 0;
                         <li>No highlighting is represented.</li>
                         
                     </ul>
+                        <xsl:call-template name="rights"/>
                     </main>
                 </body>
             </html>
